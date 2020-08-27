@@ -12,4 +12,5 @@ Type labels are used to label the category of a contribution. The options are as
 * `enhancement` - The contribution improves the user's experience (in our case the user is the Bottle Buddy team)
 * `component` - The contribution implements a major piece of architecture
 * `bug` - The contribution fixes a bug in the Bottle Buddy Embedded code base
+* `setup` - The contribution installs a new tool or something similar
 
