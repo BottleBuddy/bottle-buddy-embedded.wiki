@@ -1,4 +1,8 @@
 # Setting up Bottle Buddy Embedded
+* Prerequisites: Please complete the following steps first:
+    * Ensure you have `Python` (version >= 3.4) installed on your machine
+* Clone the repository
+* Execute the `Python` script located at `scripts/install_bbe.py`
 
 # Branching Strategy
 We will be using [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) for our git workflow.
