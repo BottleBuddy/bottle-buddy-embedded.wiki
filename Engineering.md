@@ -1,8 +1,38 @@
 # Setting up Bottle Buddy Embedded
-* Prerequisites: Please complete the following steps first:
-    * Ensure you have `Python` (version >= 3.4) installed on your machine
-* Clone the repository
-* Execute the `Python` script located at `scripts/install_bbe.py`
+
+**This guide is for Windows only. Linux and MacOS guides are currently in development**
+
+As of 9/14/20, we have decided to use [PlatformIO](https://platformio.org/) as our IDE of choice to flash the Arduino esp32dev board. One of our goals is to make it as easy as possible to get started developing with as little prereqs as possible. With that said, there are a few software packages you need to have installed before you are ready to start contributing:
+1. Ensure you have `Python` (version >= 3.4) installed on your machine.
+2. Install [Microsoft Visual Studio Code](https://code.visualstudio.com/). This should be easily completed with VS Code's install wizard.
+
+For this part of the tutorial, we have compiled some pictures of VS Code's UI with red boxes to guide you through this process. `PlatformIO` is not its own IDE; it is an extension for Microsoft VS Code. Thus, the first step is to install the extension within VS Code. First click on the `Extensions` tab on the left:
+
+![extensions](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/extensions.png)
+
+This should bring up a search bar. Search for `PlatformIO` and click install:
+
+![install-platformio](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/install-platformio.png)
+
+This should have added a new tab called `PlatformIO` on the left underneath `Extensions`. From here, we need to clone the Bottle Buddy Embedded repository. To do this, first navigate to wherever you would like the project directory to live on your filesystem, then run the following commands:
+- `git clone https://github.com/BottleBuddy/bottle-buddy-embedded.git`
+- `cd bottle-buddy-embedded && git checkout develop`
+
+The last step is to create a new `PlatformIO` project from the repo you just cloned. First, click the `PlatformIO` tab on the right. Then, on the menu that opens up, click `Quick Access > PIO Home > Open`:
+
+![open-platformio-home](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/open-platformio-home.png)
+
+Next, open the project using the repo you cloned by clicking `Open Project`:
+
+![open-project](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/open-project.png)
+
+Once you click Open Project, navigate to the root directory of the repository (so you _should_ enter the `bottle-buddy-embedded` folder) to create the project. **It is very important that you choose the root directory of the repository to create the project.**
+
+From here, you are (hopefully) ready to flash the board!! There should be a blue footer at the bottom of your screen that allows you to compile and flash to the board:
+
+![flash](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/flash.png)
+
+The check mark compiles the code only
 
 # Branching Strategy
 We will be using [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) for our git workflow.
