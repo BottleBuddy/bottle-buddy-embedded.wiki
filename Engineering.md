@@ -34,7 +34,7 @@ From here, you are (hopefully) ready to flash the board!! There should be a blue
 
 ![flash](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/flash.png)
 
-The check mark compiles the code only, while the arrow compiles and flashes the board. At this point, you should be able to compile the code with no problems, however you might run into some problems when trying to flash the board. If you get an error pertaining to what port you are using to flash, then verify that the `upload_port` key underneath `[env:esp32dev]` within the `platformio.ini` file (which is located at the root of the repository) is set to the correct port you are using on your computer to flash the board (you can find the port you are using in Device Manager on Windows). If you are using the right port and still unable to flash the board, then it may be a problem with your computer's hardware (for example, when I tried to flash my board the first time, it only worked from certain USB ports on my machine).
+The check mark compiles the code only, while the arrow compiles and flashes the board. At this point, you should be able to compile the code with no problems, however you might run into some problems when trying to flash the board. If you get an error pertaining to what port you are using to flash, then verify that the `upload_port` key underneath `[env:esp32dev]` within the `platformio.ini` file (which is located at the root of the repository) is set to the correct port you are using on your computer to flash the board (you can find the port you are using in Device Manager on Windows). If you are using the right port and are still unable to flash the board, then it may be a problem with your computer's hardware (for example, when I tried to flash my board the first time, it only worked from certain USB ports on my machine).
 
 # Branching Strategy
 We will be using [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) for our git workflow.
@@ -49,13 +49,3 @@ Type labels are used to label the category of a contribution. The options are as
 * `component` - The contribution implements a major piece of architecture
 * `bug` - The contribution fixes a bug in the Bottle Buddy Embedded code base
 * `setup` - The contribution installs a new tool or something similar
-
-# Arduino IDE setup
-In order to flash the Arduino board using the Arduino IDE, follow these setup steps:
-* Copy the json file located at the root of the repository on the `develop` branch into `File > Preferences > "Additional Boards Manager URLs"`
-* Navigate to `Tools > Boards > Boards Manager`, then search for esp32 and install the latest version
-* Navigate to `Tools > Boards > ESP32 Arduino` and select `ESP32 Dev Module`
-* Plug in the device to your computer. Now go to `Device Manager > Ports(COM & LPT)` and identify which `COM` port is in use e.g. `COM3`
-* Navigate to `Tools > Port` and select the correct port
-* Now, when uploading code, hold down the `IO0` button next to the USB port on the device to allow connection
-
