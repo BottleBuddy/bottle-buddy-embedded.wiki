@@ -4,7 +4,7 @@
 
 As of 9/14/20, we have decided to use [PlatformIO](https://platformio.org/) as our IDE of choice to flash the Arduino esp32dev board. One of our goals is to make it as easy as possible to get started developing with as little prereqs as possible. With that said, there are a few software packages you need to have installed before you are ready to start contributing:
 1. Ensure you have `Python` (version >= 3.4) installed on your machine.
-2. Install [Microsoft Visual Studio Code](https://code.visualstudio.com/). This should be easily completed with VS Code's install wizard.
+2. Install [Microsoft Visual Studio Code](https://code.visualstudio.com/). This should be easily completed with VS Code's install wizard (default settings should all be fine).
 
 For this part of the tutorial, we have compiled some pictures of VS Code's UI with red boxes to guide you. `PlatformIO` is not its own IDE; it is an extension for Microsoft VS Code. Thus, the first step is to install the extension within VS Code. First click on the `Extensions` tab on the left:
 
