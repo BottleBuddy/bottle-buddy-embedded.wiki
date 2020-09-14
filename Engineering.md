@@ -6,7 +6,7 @@ As of 9/14/20, we have decided to use [PlatformIO](https://platformio.org/) as o
 1. Ensure you have `Python` (version >= 3.4) installed on your machine.
 2. Install [Microsoft Visual Studio Code](https://code.visualstudio.com/). This should be easily completed with VS Code's install wizard.
 
-For this part of the tutorial, we have compiled some pictures of VS Code's UI with red boxes to guide you through this process. `PlatformIO` is not its own IDE; it is an extension for Microsoft VS Code. Thus, the first step is to install the extension within VS Code. First click on the `Extensions` tab on the left:
+For this part of the tutorial, we have compiled some pictures of VS Code's UI with red boxes to guide you. `PlatformIO` is not its own IDE; it is an extension for Microsoft VS Code. Thus, the first step is to install the extension within VS Code. First click on the `Extensions` tab on the left:
 
 ![extensions](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/extensions.png)
 
