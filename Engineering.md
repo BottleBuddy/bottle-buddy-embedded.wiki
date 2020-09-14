@@ -32,7 +32,7 @@ From here, you are (hopefully) ready to flash the board!! There should be a blue
 
 ![flash](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/flash.png)
 
-The check mark compiles the code only
+The check mark compiles the code only, while the arrow compiles and flashes the board. At this point, you should be able to compile the code with no problems, however you might run into some problems when trying to flash the board. If you get an error pertaining to what port you are using to flash, then verify that the `upload_port` key underneath `[env:esp32dev]` within the `platformio.ini` file (which is located at the root of the repository) is set to the correct port you are using on your computer to flash the board (you can find the port you are using in Device Manager on Windows). If you are using the right port and still unable to flash the board, then it may be a problem with your computer's hardware (for example, when I tried to flash my board the first time, it only worked from certain USB ports on my machine).
 
 # Branching Strategy
 We will be using [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) for our git workflow.
