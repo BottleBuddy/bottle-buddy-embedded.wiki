@@ -26,7 +26,9 @@ Next, open the project using the repo you cloned by clicking `Open Project`:
 
 ![open-project](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/open-project.png)
 
-Once you click Open Project, navigate to the root directory of the repository (so you _should_ enter the `bottle-buddy-embedded` folder) to create the project. **It is very important that you choose the root directory of the repository to create the project.**
+Once you click Open Project, navigate to the root directory of the repository (so you _should_ enter the `bottle-buddy-embedded` folder) to create the project. You should see a big blue button that says 'Open "bottle-buddy-embedded"'. **It is very important that you choose the root directory of the repository to create the project and the blue button says 'Open "bottle-buddy-embedded"'.**:
+
+![choose-dir](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/choose-dir.png)
 
 From here, you are (hopefully) ready to flash the board!! There should be a blue footer at the bottom of your screen that allows you to compile and flash to the board:
 
