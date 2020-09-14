@@ -18,7 +18,7 @@ This should have added a new tab called `PlatformIO` on the left underneath `Ext
 - `git clone https://github.com/BottleBuddy/bottle-buddy-embedded.git`
 - `cd bottle-buddy-embedded && git checkout develop`
 
-The last step is to create a new `PlatformIO` project from the repo you just cloned. First, click the `PlatformIO` tab on the right. Then, on the menu that opens up, click `Quick Access > PIO Home > Open`:
+The last step is to create a new `PlatformIO` project from the repo you just cloned. First, click the `PlatformIO` tab on the left. Then, on the menu that opens up, click `Quick Access > PIO Home > Open`:
 
 ![open-platformio-home](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/open-platformio-home.png)
 
