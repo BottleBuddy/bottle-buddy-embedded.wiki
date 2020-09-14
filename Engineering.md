@@ -14,7 +14,7 @@ This should bring up a search bar. Search for `PlatformIO` and click install:
 
 ![install-platformio](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/install-platformio.png)
 
-This should have added a new tab called `PlatformIO` on the left underneath `Extensions`. From here, we need to clone the Bottle Buddy Embedded repository. To do this, first navigate to wherever you would like the project directory to live on your filesystem, then run the following commands:
+The installation will most likely take a few minutes and you will have to restart VS Code. Once this is done, you should see a new tab called `PlatformIO` on the left underneath `Extensions`. From here, we need to clone the Bottle Buddy Embedded repository. To do this, first navigate to wherever you would like the project directory to live on your filesystem, then run the following commands:
 - `git clone https://github.com/BottleBuddy/bottle-buddy-embedded.git`
 - `cd bottle-buddy-embedded && git checkout develop`
 
