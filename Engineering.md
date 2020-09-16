@@ -3,7 +3,7 @@
 **This guide is for Windows only. Linux and MacOS guides are currently in development**
 
 As of 9/14/20, we have decided to use [PlatformIO](https://platformio.org/) as our IDE of choice to flash the Arduino esp32dev board. One of our goals is to make it as easy as possible to get started developing with as little prereqs as possible. With that said, there are a few software packages you need to have installed before you are ready to start contributing:
-1. Ensure you have `Python` (version >= 3.4) installed on your machine.
+1. Ensure you have [Python](https://www.python.org/downloads/) (version >= 3.4) installed on your machine.
 2. Install [Microsoft Visual Studio Code](https://code.visualstudio.com/). This should be easily completed with VS Code's install wizard (default settings should all be fine).
 
 For this tutorial, we have compiled some pictures of VS Code's UI with red boxes to guide you. `PlatformIO` is not its own IDE; it is an extension for Microsoft VS Code. Thus, the first step is to install the extension within VS Code. First click on the `Extensions` tab on the left:
@@ -34,7 +34,9 @@ From here, you are (hopefully) ready to flash the board!! There should be a blue
 
 ![flash](https://github.com/BottleBuddy/bottle-buddy-embedded/blob/develop/assets/img/flash.png)
 
-The check mark compiles the code only, while the arrow compiles and flashes the board. At this point, you should be able to compile the code with no problems, however you might run into some problems when trying to flash the board. If you get an error pertaining to what port you are using to flash, then verify that the `upload_port` key underneath `[env:esp32dev]` within the `platformio.ini` file (which is located at the root of the repository) is set to the correct port you are using on your computer to flash the board (you can find the port you are using in Device Manager on Windows). If you are using the right port and are still unable to flash the board, then it may be a problem with your computer's hardware (for example, when I tried to flash my board the first time, it only worked from certain USB ports on my machine).
+The check mark compiles the code only, while the arrow compiles and flashes the board. At this point, you should be able to compile the code with no problems, however you might run into some problems when trying to flash the board.
+- If you get an error pertaining to what port you are using to flash, then verify that the `upload_port` key underneath `[env:esp32dev]` within the `platformio.ini` file (which is located at the root of the repository) is set to the correct port you are using on your computer to flash the board (you can find the port you are using in Device Manager).
+- If you are using the right port and are still unable to flash the board, then it may be a problem with your computer's hardware (for example, when I tried to flash my board the first time, it only worked from certain USB ports on my machine).
 
 # Branching Strategy
 We will be using [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) for our git workflow.
